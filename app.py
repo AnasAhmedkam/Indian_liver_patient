@@ -24,7 +24,7 @@ st.set_page_config(
     page_title="HepatoCare · Liver Health Prediction",
     page_icon="🫀",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="collapsed",  # <-- Now it starts closed
 )
 
 
@@ -72,7 +72,8 @@ st.markdown(
         color: {INK};
         font-family: "Inter", "Segoe UI", sans-serif;
     }}
-    #MainMenu, footer, header {{ visibility: hidden; }}
+    #MainMenu {{ visibility: hidden; }}
+    footer {{ visibility: hidden; }}
 
 
     /* ---------- Sidebar ---------- */
